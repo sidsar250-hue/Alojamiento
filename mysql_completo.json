@@ -1,0 +1,1024 @@
+[
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$67YF2MjP94h4H1DGYJVEcE$FoIMsbJyQtrWuHXw0J+Ka58jOGFn11EaIXg7C4FC0Xg=",
+    "last_login": "2026-11-27T17:46:01.726Z",
+    "is_superuser": false,
+    "username": "cliente1",
+    "first_name": "cliente1",
+    "last_name": "cliente1",
+    "email": "cliente1@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-11-25T12:38:59.350Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$UY5Y1yAGqC6KkSS8HDNfw5$3Lj+P0U9sRNUar9iJWzsjtnE12tvXSTq4ZI2AB2hRQ0=",
+    "last_login": "2026-11-26T14:42:03.060Z",
+    "is_superuser": true,
+    "username": "ronald",
+    "first_name": "",
+    "last_name": "",
+    "email": "sidsar250@gmail.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-11-25T12:46:37.788Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$wKJXFDSQrEqLkJrO6sEI6K$fzCq6ogTIwFcaX0FHkoYsgaThPI0qrdFvaA55tgT3/c=",
+    "last_login": "2026-11-26T14:46:09.377Z",
+    "is_superuser": false,
+    "username": "recepcionista",
+    "first_name": "recepcionista",
+    "last_name": "recepcionista",
+    "email": "sidsar250@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-11-25T12:49:12.757Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$BejoDfgGIZnq7BiXswQtHp$de2gDxWrbOqqnXv0/0AbVdKhTBG1QRoGiaO3ApAVdq0=",
+    "last_login": "2026-11-25T16:07:16.257Z",
+    "is_superuser": false,
+    "username": "gerente",
+    "first_name": "gerente",
+    "last_name": "gerente",
+    "email": "gerente@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-11-25T12:56:09.646Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$rucKWTjX6DOz7Kh0bTP7md$itu1WkJ00BcEzt/6LjYJTuI6h8oFl7BAbLwlIGY/P30=",
+    "last_login": "2026-11-27T17:49:45.765Z",
+    "is_superuser": false,
+    "username": "administrador",
+    "first_name": "administrador",
+    "last_name": "administrador",
+    "email": "administrador@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-11-25T12:57:34.899Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$1liPigKdRZXIGikngts8d7$KWT4RWWdcSuj/TaK+s3E9gJyzYf+aPRqVHVOa+axjBM=",
+    "last_login": "2026-11-27T12:31:52.448Z",
+    "is_superuser": false,
+    "username": "cliente2",
+    "first_name": "cliente2",
+    "last_name": "cliente2",
+    "email": "cliente2@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-11-25T15:37:41.986Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "alojamiento.rol",
+  "pk": 1,
+  "fields": {
+    "nombre": "Administrador",
+    "descripcion": "Acceso total al sistema, configuración de establecimientos, usuarios y reportes."
+  }
+},
+{
+  "model": "alojamiento.rol",
+  "pk": 2,
+  "fields": {
+    "nombre": "Gerente",
+    "descripcion": "Acceso a dashboard, indicadores, estadísticas, ocupación, ingresos y reportes."
+  }
+},
+{
+  "model": "alojamiento.rol",
+  "pk": 3,
+  "fields": {
+    "nombre": "Recepcionista",
+    "descripcion": "Gestión de huéspedes, reservas, disponibilidad, check-in, check-out, pagos y servicios."
+  }
+},
+{
+  "model": "alojamiento.rol",
+  "pk": 4,
+  "fields": {
+    "nombre": "Cliente",
+    "descripcion": "Consulta pública de alojamientos, disponibilidad y gestión de sus reservas."
+  }
+},
+{
+  "model": "alojamiento.rol",
+  "pk": 5,
+  "fields": {
+    "nombre": "Gestor de Alojamiento",
+    "descripcion": "Gestión de alojamientos, habitaciones, tarifas y reportes"
+  }
+},
+{
+  "model": "alojamiento.perfilusuario",
+  "pk": 1,
+  "fields": {
+    "usuario": [
+      "cliente1"
+    ],
+    "rol": 4,
+    "telefono": "30111111111",
+    "activo": true,
+    "tipo_documento": "CC",
+    "documento": ""
+  }
+},
+{
+  "model": "alojamiento.perfilusuario",
+  "pk": 2,
+  "fields": {
+    "usuario": [
+      "recepcionista"
+    ],
+    "rol": 3,
+    "telefono": "30111111111",
+    "activo": true,
+    "tipo_documento": "CC",
+    "documento": "12345678"
+  }
+},
+{
+  "model": "alojamiento.perfilusuario",
+  "pk": 3,
+  "fields": {
+    "usuario": [
+      "gerente"
+    ],
+    "rol": 2,
+    "telefono": "3010000000",
+    "activo": true,
+    "tipo_documento": "CC",
+    "documento": "123"
+  }
+},
+{
+  "model": "alojamiento.perfilusuario",
+  "pk": 4,
+  "fields": {
+    "usuario": [
+      "administrador"
+    ],
+    "rol": 1,
+    "telefono": "301000000",
+    "activo": true,
+    "tipo_documento": "CC",
+    "documento": ""
+  }
+},
+{
+  "model": "alojamiento.perfilusuario",
+  "pk": 5,
+  "fields": {
+    "usuario": [
+      "cliente2"
+    ],
+    "rol": 4,
+    "telefono": "3010000001",
+    "activo": true,
+    "tipo_documento": "CC",
+    "documento": ""
+  }
+},
+{
+  "model": "alojamiento.municipio",
+  "pk": 1,
+  "fields": {
+    "nombre": "Riohacha",
+    "codigo_dane": "",
+    "latitud": "11.544444",
+    "longitud": "-72.907222",
+    "descripcion": "Capital departamental, malecón turístico, playas y puerta cultural Wayuu."
+  }
+},
+{
+  "model": "alojamiento.municipio",
+  "pk": 2,
+  "fields": {
+    "nombre": "Maicao",
+    "codigo_dane": "",
+    "latitud": "11.377778",
+    "longitud": "-72.238889",
+    "descripcion": "Centro comercial fronterizo y cultural con la Mezquita Omar Ibn Al-Jattab."
+  }
+},
+{
+  "model": "alojamiento.municipio",
+  "pk": 3,
+  "fields": {
+    "nombre": "Uribia",
+    "codigo_dane": "",
+    "latitud": "11.713889",
+    "longitud": "-71.265278",
+    "descripcion": "Capital indígena de Colombia, puerta de entrada al Cabo de la Vela y Punta Gallinas."
+  }
+},
+{
+  "model": "alojamiento.municipio",
+  "pk": 4,
+  "fields": {
+    "nombre": "Manaure",
+    "codigo_dane": "",
+    "latitud": "11.775000",
+    "longitud": "-72.444444",
+    "descripcion": "Famosa por sus extensas salinas marítimas y avistamiento de flamencos rosados."
+  }
+},
+{
+  "model": "alojamiento.municipio",
+  "pk": 5,
+  "fields": {
+    "nombre": "Dibulla",
+    "codigo_dane": "",
+    "latitud": "11.272222",
+    "longitud": "-73.309167",
+    "descripcion": "Playas vírgenes, desembocadura de ríos de la Sierra Nevada y ecoturismo en Palomino."
+  }
+},
+{
+  "model": "alojamiento.municipio",
+  "pk": 6,
+  "fields": {
+    "nombre": "Albania",
+    "codigo_dane": "",
+    "latitud": "11.160833",
+    "longitud": "-72.592222",
+    "descripcion": "Corazón minero y puente entre la Baja y Media Guajira."
+  }
+},
+{
+  "model": "alojamiento.municipio",
+  "pk": 7,
+  "fields": {
+    "nombre": "Barrancas",
+    "codigo_dane": "",
+    "latitud": "10.957778",
+    "longitud": "-72.787500",
+    "descripcion": "Tierra de tradición cultural, cercanía a la Serranía del Perijá."
+  }
+},
+{
+  "model": "alojamiento.municipio",
+  "pk": 8,
+  "fields": {
+    "nombre": "Distracción",
+    "codigo_dane": "",
+    "latitud": "10.895833",
+    "longitud": "-72.886111",
+    "descripcion": "Municipio agrícola y ribereño sobre el río Ranchería."
+  }
+},
+{
+  "model": "alojamiento.municipio",
+  "pk": 9,
+  "fields": {
+    "nombre": "El Molino",
+    "codigo_dane": "",
+    "latitud": "10.652500",
+    "longitud": "-72.924722",
+    "descripcion": "Patrimonio cultural e histórico en el sur de La Guajira."
+  }
+},
+{
+  "model": "alojamiento.municipio",
+  "pk": 10,
+  "fields": {
+    "nombre": "Fonseca",
+    "codigo_dane": "",
+    "latitud": "10.885833",
+    "longitud": "-72.848056",
+    "descripcion": "Importante centro comercial y cultural del sur guajiro."
+  }
+},
+{
+  "model": "alojamiento.municipio",
+  "pk": 11,
+  "fields": {
+    "nombre": "Hatonuevo",
+    "codigo_dane": "",
+    "latitud": "11.069444",
+    "longitud": "-72.761111",
+    "descripcion": "Municipio estratégico entre el complejo carbonífero y el sur del departamento."
+  }
+},
+{
+  "model": "alojamiento.municipio",
+  "pk": 12,
+  "fields": {
+    "nombre": "La Jagua del Pilar",
+    "codigo_dane": "",
+    "latitud": "10.510556",
+    "longitud": "-73.071389",
+    "descripcion": "Municipio más meridional de La Guajira, en las estribaciones de la Serranía del Perijá."
+  }
+},
+{
+  "model": "alojamiento.municipio",
+  "pk": 13,
+  "fields": {
+    "nombre": "San Juan del Cesar",
+    "codigo_dane": "",
+    "latitud": "10.771389",
+    "longitud": "-73.003056",
+    "descripcion": "Capital cultural y musical del sur de La Guajira, cuna de compositores."
+  }
+},
+{
+  "model": "alojamiento.municipio",
+  "pk": 14,
+  "fields": {
+    "nombre": "Urumita",
+    "codigo_dane": "",
+    "latitud": "10.559444",
+    "longitud": "-73.012778",
+    "descripcion": "Tierra de flores y tradiciones folclóricas en el sur departamental."
+  }
+},
+{
+  "model": "alojamiento.municipio",
+  "pk": 15,
+  "fields": {
+    "nombre": "Villanueva",
+    "codigo_dane": "",
+    "latitud": "10.605278",
+    "longitud": "-72.980000",
+    "descripcion": "Cuna de acordeones y festivales vallenatos en el sur de La Guajira."
+  }
+},
+{
+  "model": "alojamiento.municipio",
+  "pk": 16,
+  "fields": {
+    "nombre": "Palomino",
+    "codigo_dane": "44279",
+    "latitud": "11.243611",
+    "longitud": "-73.559444",
+    "descripcion": "Corregimiento de Dibulla reconocido por sus ríos, playas y ambiente eco-turístico."
+  }
+},
+{
+  "model": "alojamiento.municipio",
+  "pk": 17,
+  "fields": {
+    "nombre": "Cabo de la Vela",
+    "codigo_dane": "44847",
+    "latitud": "12.203611",
+    "longitud": "-72.144444",
+    "descripcion": "Destino emblemático wayuu con dunas, Pilón de Azúcar y playas desérticas."
+  }
+},
+{
+  "model": "alojamiento.municipio",
+  "pk": 18,
+  "fields": {
+    "nombre": "Punta Gallinas",
+    "codigo_dane": "44847",
+    "latitud": "12.456111",
+    "longitud": "-71.664167",
+    "descripcion": "Punto más septentrional de Colombia y Suramérica con dunas de Taroa."
+  }
+},
+{
+  "model": "alojamiento.sitioturistico",
+  "pk": 1,
+  "fields": {
+    "municipio": 3,
+    "nombre": "Cabo de la Vela",
+    "categoria": "Turismo",
+    "descripcion": "Icono turístico donde el desierto se encuentra con el mar Caribe y la cultura Wayuu."
+  }
+},
+{
+  "model": "alojamiento.sitioturistico",
+  "pk": 2,
+  "fields": {
+    "municipio": 1,
+    "nombre": "Santuario de Fauna y Flora Los Flamencos",
+    "categoria": "Turismo",
+    "descripcion": "Lagunas costeras en Camarones ideales para avistamiento de aves."
+  }
+},
+{
+  "model": "alojamiento.sitioturistico",
+  "pk": 3,
+  "fields": {
+    "municipio": 5,
+    "nombre": "Playas de Palomino",
+    "categoria": "Turismo",
+    "descripcion": "Encuentro entre los ríos de la Sierra Nevada de Santa Marta y el mar Caribe."
+  }
+},
+{
+  "model": "alojamiento.sitioturistico",
+  "pk": 4,
+  "fields": {
+    "municipio": 4,
+    "nombre": "Salinas Marítimas de Manaure",
+    "categoria": "Turismo",
+    "descripcion": "El complejo salinero más importante de Colombia con paisajes blancos únicos."
+  }
+},
+{
+  "model": "alojamiento.sitioturistico",
+  "pk": 5,
+  "fields": {
+    "municipio": 1,
+    "nombre": "Malecón y Playa de Riohacha",
+    "categoria": "Playa y Paseo",
+    "descripcion": "Recorrido costero con vista al mar Caribe y atardeceres."
+  }
+},
+{
+  "model": "alojamiento.sitioturistico",
+  "pk": 6,
+  "fields": {
+    "municipio": 1,
+    "nombre": "Santuario de Flora y Fauna Los Flamencos",
+    "categoria": "Ecoturismo",
+    "descripcion": "Humedal costero famoso por sus flamencos rosados y avistamiento de aves."
+  }
+},
+{
+  "model": "alojamiento.sitioturistico",
+  "pk": 7,
+  "fields": {
+    "municipio": 4,
+    "nombre": "Salinas de Manaure",
+    "categoria": "Cultura y Naturaleza",
+    "descripcion": "Explora las charcas de sal y la tradición salinera wayuu."
+  }
+},
+{
+  "model": "alojamiento.sitioturistico",
+  "pk": 8,
+  "fields": {
+    "municipio": 17,
+    "nombre": "El Pilón de Azúcar y Faro",
+    "categoria": "Paisaje y Playa",
+    "descripcion": "Mirador natural y playas icónicas del Cabo de la Vela."
+  }
+},
+{
+  "model": "alojamiento.sitioturistico",
+  "pk": 9,
+  "fields": {
+    "municipio": 18,
+    "nombre": "Dunas de Taroa",
+    "categoria": "Aventura",
+    "descripcion": "Grandes dunas de arena que se encuentran con el mar Caribe."
+  }
+},
+{
+  "model": "alojamiento.sitioturistico",
+  "pk": 10,
+  "fields": {
+    "municipio": 16,
+    "nombre": "Río Palomino y Playa",
+    "categoria": "Ecoturismo",
+    "descripcion": "Descenso en tubing por el río y descanso frente al mar."
+  }
+},
+{
+  "model": "alojamiento.alojamiento",
+  "pk": 1,
+  "fields": {
+    "nombre": "alojamiento1",
+    "tipo": "Posada Turística",
+    "municipio": 1,
+    "direccion": "calle 15#7-40",
+    "latitud": "11.544444",
+    "longitud": "-72.907222",
+    "telefono": "301000001",
+    "correo": "alojamiento1@gmail.com",
+    "estrellas": 3,
+    "descripcion": "un lugar comodo para estar",
+    "servicios_incluidos": "Wi-Fi, Aire Acondicionado, Parqueadero, Recepción 24h,sala de espa",
+    "estado": "ACTIVO",
+    "creado_en": "2026-11-25T12:55:08.765Z"
+  }
+},
+{
+  "model": "alojamiento.alojamiento",
+  "pk": 2,
+  "fields": {
+    "nombre": "alojamiento2",
+    "tipo": "Hotel",
+    "municipio": 6,
+    "direccion": "calle15#7-40",
+    "latitud": "11.160833",
+    "longitud": "-72.592222",
+    "telefono": "3000000000",
+    "correo": "alojamiento2@gmail.com",
+    "estrellas": 3,
+    "descripcion": "un lugar calido para estar",
+    "servicios_incluidos": "Wi-Fi, Aire Acondicionado, Parqueadero, Recepción 24h",
+    "estado": "ACTIVO",
+    "creado_en": "2026-11-27T15:29:22.872Z"
+  }
+},
+{
+  "model": "alojamiento.alojamiento",
+  "pk": 4,
+  "fields": {
+    "nombre": "Alojamiento3",
+    "tipo": "Hotel",
+    "municipio": 7,
+    "direccion": "calle15#7-40",
+    "latitud": "10.957778",
+    "longitud": "-72.787500",
+    "telefono": "30100000000",
+    "correo": "Alojamiento3@gmail.com",
+    "estrellas": 5,
+    "descripcion": "un lugar calido para estar",
+    "servicios_incluidos": "Wi-Fi, Aire Acondicionado, Parqueadero, Recepción 24h",
+    "estado": "ACTIVO",
+    "creado_en": "2026-11-27T16:04:14.088Z"
+  }
+},
+{
+  "model": "alojamiento.alojamiento",
+  "pk": 5,
+  "fields": {
+    "nombre": "Alojamiento4",
+    "tipo": "Hotel",
+    "municipio": 17,
+    "direccion": "calle30#15-40",
+    "latitud": "12.203611",
+    "longitud": "-72.144444",
+    "telefono": "30100000000",
+    "correo": "Alojamiento4@gmail.com",
+    "estrellas": 3,
+    "descripcion": "un lugar diferenta para estar",
+    "servicios_incluidos": "Wi-Fi, Aire Acondicionado, Parqueadero, Recepción 24h",
+    "estado": "ACTIVO",
+    "creado_en": "2026-11-27T16:06:37.617Z"
+  }
+},
+{
+  "model": "alojamiento.alojamiento",
+  "pk": 6,
+  "fields": {
+    "nombre": "alojamiento5",
+    "tipo": "Posada",
+    "municipio": 1,
+    "direccion": "calle7#5-15",
+    "latitud": "11.544444",
+    "longitud": "-72.907222",
+    "telefono": "30100000000",
+    "correo": "alojamiento5@gmail.com",
+    "estrellas": 3,
+    "descripcion": "un lugar calido para estar",
+    "servicios_incluidos": "Wi-Fi, Aire Acondicionado, Parqueadero, Recepción 24h",
+    "estado": "ACTIVO",
+    "creado_en": "2026-11-27T17:45:15.439Z"
+  }
+},
+{
+  "model": "alojamiento.imagenalojamiento",
+  "pk": 3,
+  "fields": {
+    "alojamiento": 1,
+    "imagen": "alojamientos/galeria/alojamiento3.jpg",
+    "titulo": "",
+    "subido_en": "2026-11-25T13:02:08.613Z"
+  }
+},
+{
+  "model": "alojamiento.imagenalojamiento",
+  "pk": 5,
+  "fields": {
+    "alojamiento": 4,
+    "imagen": "alojamientos/galeria/alojamiento3_JGv3wBk.jpg",
+    "titulo": "",
+    "subido_en": "2026-11-27T16:04:14.093Z"
+  }
+},
+{
+  "model": "alojamiento.imagenalojamiento",
+  "pk": 6,
+  "fields": {
+    "alojamiento": 5,
+    "imagen": "alojamientos/galeria/alojamiento3_2A5KpO9.jpg",
+    "titulo": "",
+    "subido_en": "2026-11-27T16:06:37.624Z"
+  }
+},
+{
+  "model": "alojamiento.imagenalojamiento",
+  "pk": 7,
+  "fields": {
+    "alojamiento": 6,
+    "imagen": "alojamientos/galeria/alojamiento3_9sitjA9.jpg",
+    "titulo": "",
+    "subido_en": "2026-11-27T17:45:15.444Z"
+  }
+},
+{
+  "model": "alojamiento.tipohabitacion",
+  "pk": 1,
+  "fields": {
+    "nombre": "Sencilla",
+    "descripcion": "Habitación cómoda ideal para viajeros individuales."
+  }
+},
+{
+  "model": "alojamiento.tipohabitacion",
+  "pk": 2,
+  "fields": {
+    "nombre": "Doble",
+    "descripcion": "Habitación con cama matrimonial o dos sencillas para parejas o amigos."
+  }
+},
+{
+  "model": "alojamiento.tipohabitacion",
+  "pk": 3,
+  "fields": {
+    "nombre": "Triple",
+    "descripcion": "Habitación amplia para grupos pequeños o familias."
+  }
+},
+{
+  "model": "alojamiento.tipohabitacion",
+  "pk": 4,
+  "fields": {
+    "nombre": "Familiar / Suite",
+    "descripcion": "Espacio amplio con vista panorámica y comodidades superiores."
+  }
+},
+{
+  "model": "alojamiento.tipohabitacion",
+  "pk": 5,
+  "fields": {
+    "nombre": "Cabaña Ecológica",
+    "descripcion": "Alojamiento típico integrado con la naturaleza guajira."
+  }
+},
+{
+  "model": "alojamiento.tipohabitacion",
+  "pk": 6,
+  "fields": {
+    "nombre": "Familiar",
+    "descripcion": "Amplia habitación para grupos o familias"
+  }
+},
+{
+  "model": "alojamiento.tipohabitacion",
+  "pk": 7,
+  "fields": {
+    "nombre": "Suite",
+    "descripcion": "Habitación superior con espacio adicional y vista"
+  }
+},
+{
+  "model": "alojamiento.tipohabitacion",
+  "pk": 8,
+  "fields": {
+    "nombre": "Cabaña / Eco-Habitación",
+    "descripcion": "Alojamiento natural o estilo cabaña"
+  }
+},
+{
+  "model": "alojamiento.habitacion",
+  "pk": 1,
+  "fields": {
+    "alojamiento": 1,
+    "tipo": 1,
+    "numero": "001",
+    "piso": 1,
+    "capacidad": 2,
+    "precio_noche": "100000.00",
+    "descripcion": "habitacion con cama doble",
+    "imagen": "habitaciones/alojamiento1jpg.jpg",
+    "estado": "DISPONIBLE"
+  }
+},
+{
+  "model": "alojamiento.habitacion",
+  "pk": 2,
+  "fields": {
+    "alojamiento": 2,
+    "tipo": 2,
+    "numero": "002",
+    "piso": 1,
+    "capacidad": 2,
+    "precio_noche": "200000.00",
+    "descripcion": "100% amoblado",
+    "imagen": "habitaciones/alojamiento2.jpg",
+    "estado": "DISPONIBLE"
+  }
+},
+{
+  "model": "alojamiento.habitacion",
+  "pk": 3,
+  "fields": {
+    "alojamiento": 4,
+    "tipo": 6,
+    "numero": "003",
+    "piso": 1,
+    "capacidad": 3,
+    "precio_noche": "400000.00",
+    "descripcion": "Dos camas doble",
+    "imagen": "habitaciones/alojamiento2_epA1AhA.jpg",
+    "estado": "DISPONIBLE"
+  }
+},
+{
+  "model": "alojamiento.habitacion",
+  "pk": 4,
+  "fields": {
+    "alojamiento": 5,
+    "tipo": 6,
+    "numero": "004",
+    "piso": 1,
+    "capacidad": 2,
+    "precio_noche": "300000.00",
+    "descripcion": "cama doble",
+    "imagen": "habitaciones/alojamiento1jpg_qBNYY3J.jpg",
+    "estado": "DISPONIBLE"
+  }
+},
+{
+  "model": "alojamiento.habitacion",
+  "pk": 5,
+  "fields": {
+    "alojamiento": 6,
+    "tipo": 1,
+    "numero": "005",
+    "piso": 1,
+    "capacidad": 2,
+    "precio_noche": "280000.00",
+    "descripcion": "",
+    "imagen": "habitaciones/alojamiento1jpg_zFaxt6P.jpg",
+    "estado": "DISPONIBLE"
+  }
+},
+{
+  "model": "alojamiento.huesped",
+  "pk": 1,
+  "fields": {
+    "origen": "PORTAL_CLIENTE",
+    "tipo_documento": "CC",
+    "numero_documento": "000001",
+    "usuario": [
+      "cliente1"
+    ],
+    "foto_perfil": "perfiles_huespedes/customer_BNpvlfq.png",
+    "nombres": "cliente1",
+    "apellidos": "cliente1",
+    "telefono": "30111111111",
+    "correo": "cliente1@gmail.com",
+    "nacionalidad": "Colombiana",
+    "contacto_emergencia": "",
+    "registrado_en": "2026-11-25T12:39:00.348Z"
+  }
+},
+{
+  "model": "alojamiento.huesped",
+  "pk": 2,
+  "fields": {
+    "origen": "ALOJAMIENTO",
+    "tipo_documento": "CC",
+    "numero_documento": "000002",
+    "usuario": null,
+    "foto_perfil": "",
+    "nombres": "cliente2",
+    "apellidos": "cliente2",
+    "telefono": "301000001",
+    "correo": "cliente2@gmail.com",
+    "nacionalidad": "Colombiana",
+    "contacto_emergencia": "",
+    "registrado_en": "2026-11-25T12:50:58.137Z"
+  }
+},
+{
+  "model": "alojamiento.huesped",
+  "pk": 3,
+  "fields": {
+    "origen": "PORTAL_CLIENTE",
+    "tipo_documento": "CC",
+    "numero_documento": "000006",
+    "usuario": [
+      "cliente2"
+    ],
+    "foto_perfil": "perfiles_huespedes/customer.png",
+    "nombres": "cliente2",
+    "apellidos": "cliente2",
+    "telefono": "3010000001",
+    "correo": "cliente2@gmail.com",
+    "nacionalidad": "Colombiana",
+    "contacto_emergencia": "",
+    "registrado_en": "2026-11-25T15:37:42.999Z"
+  }
+},
+{
+  "model": "alojamiento.reserva",
+  "pk": 1,
+  "fields": {
+    "codigo": "RSH-261126-001",
+    "alojamiento": 1,
+    "habitacion": 1,
+    "huesped": 1,
+    "creado_por": [
+      "cliente1"
+    ],
+    "origen": "WEB_CLIENTE",
+    "fecha_entrada": "2026-11-27",
+    "fecha_salida": "2026-11-29",
+    "numero_huespedes": 2,
+    "noches": 2,
+    "precio_noche": "100000.00",
+    "total_estimado": "240000.00",
+    "estado": "FINALIZADA",
+    "observaciones": "",
+    "creado_en": "2026-11-26T14:01:59.750Z",
+    "actualizado_en": "2026-11-27T13:37:12.353Z"
+  }
+},
+{
+  "model": "alojamiento.reserva",
+  "pk": 2,
+  "fields": {
+    "codigo": "RSH-261127-001",
+    "alojamiento": 1,
+    "habitacion": 1,
+    "huesped": 1,
+    "creado_por": [
+      "administrador"
+    ],
+    "origen": "RECEPCION",
+    "fecha_entrada": "2026-11-28",
+    "fecha_salida": "2026-12-03",
+    "numero_huespedes": 3,
+    "noches": 5,
+    "precio_noche": "100000.00",
+    "total_estimado": "500000.00",
+    "estado": "FINALIZADA",
+    "observaciones": "",
+    "creado_en": "2026-11-27T14:15:46.773Z",
+    "actualizado_en": "2026-11-27T14:16:38.482Z"
+  }
+},
+{
+  "model": "alojamiento.reserva",
+  "pk": 3,
+  "fields": {
+    "codigo": "RSH-261127-002",
+    "alojamiento": 2,
+    "habitacion": 2,
+    "huesped": 1,
+    "creado_por": [
+      "cliente1"
+    ],
+    "origen": "WEB_CLIENTE",
+    "fecha_entrada": "2026-11-27",
+    "fecha_salida": "2026-11-30",
+    "numero_huespedes": 2,
+    "noches": 3,
+    "precio_noche": "200000.00",
+    "total_estimado": "600000.00",
+    "estado": "CANCELADA",
+    "observaciones": "",
+    "creado_en": "2026-11-27T17:48:43.859Z",
+    "actualizado_en": "2026-11-27T17:48:49.912Z"
+  }
+},
+{
+  "model": "alojamiento.pago",
+  "pk": 1,
+  "fields": {
+    "reserva": 1,
+    "monto": "100000.00",
+    "metodo": "EFECTIVO",
+    "referencia": "Mitad de hospedaje",
+    "estado": "REGISTRADO",
+    "registrado_por": [
+      "ronald"
+    ],
+    "fecha_pago": "2026-11-26T14:45:35.389Z",
+    "notas": ""
+  }
+},
+{
+  "model": "alojamiento.pago",
+  "pk": 2,
+  "fields": {
+    "reserva": 2,
+    "monto": "500000.00",
+    "metodo": "EFECTIVO",
+    "referencia": "pago todo",
+    "estado": "REGISTRADO",
+    "registrado_por": [
+      "administrador"
+    ],
+    "fecha_pago": "2026-11-27T14:16:32.943Z",
+    "notas": ""
+  }
+},
+{
+  "model": "alojamiento.servicioadicional",
+  "pk": 1,
+  "fields": {
+    "reserva": 1,
+    "nombre": "baño de sauna",
+    "cantidad": 1,
+    "precio_unitario": "20000.00",
+    "subtotal": "20000.00",
+    "registrado_en": "2026-11-26T14:44:17.080Z"
+  }
+},
+{
+  "model": "alojamiento.servicioadicional",
+  "pk": 2,
+  "fields": {
+    "reserva": 1,
+    "nombre": "baño de sauna",
+    "cantidad": 2,
+    "precio_unitario": "20000.00",
+    "subtotal": "40000.00",
+    "registrado_en": "2026-11-26T14:44:32.704Z"
+  }
+},
+{
+  "model": "alojamiento.novedadestadia",
+  "pk": 1,
+  "fields": {
+    "reserva": 1,
+    "tipo": "CHECK_IN",
+    "descripcion": "Check-in registrado para cliente1 cliente1",
+    "registrado_por": [
+      "ronald"
+    ],
+    "fecha_registro": "2026-11-26T14:43:22.415Z"
+  }
+},
+{
+  "model": "alojamiento.novedadestadia",
+  "pk": 2,
+  "fields": {
+    "reserva": 1,
+    "tipo": "CHECK_OUT",
+    "descripcion": "Check-out registrado para cliente1 cliente1",
+    "registrado_por": [
+      "administrador"
+    ],
+    "fecha_registro": "2026-11-27T13:37:12.362Z"
+  }
+},
+{
+  "model": "alojamiento.novedadestadia",
+  "pk": 3,
+  "fields": {
+    "reserva": 2,
+    "tipo": "CHECK_IN",
+    "descripcion": "Check-in registrado para cliente1 cliente1",
+    "registrado_por": [
+      "administrador"
+    ],
+    "fecha_registro": "2026-11-27T14:16:06.476Z"
+  }
+},
+{
+  "model": "alojamiento.novedadestadia",
+  "pk": 4,
+  "fields": {
+    "reserva": 2,
+    "tipo": "CHECK_OUT",
+    "descripcion": "Check-out registrado para cliente1 cliente1",
+    "registrado_por": [
+      "administrador"
+    ],
+    "fecha_registro": "2026-11-27T14:16:38.489Z"
+  }
+}
+]
