@@ -47,6 +47,7 @@ if not DEBUG:
             "BACKEND": "whitenoise.storage.CompressedStaticFilesStorage",
         },
     }
+    STATICFILES_STORAGE = "whitenoise.storage.CompressedStaticFilesStorage"
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
     "whitenoise.middleware.WhiteNoiseMiddleware",
