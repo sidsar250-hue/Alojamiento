@@ -122,6 +122,7 @@ class ImagenAlojamiento(models.Model):
     imagen = models.ImageField(upload_to='alojamientos/galeria/')
     titulo = models.CharField(max_length=120, blank=True)
     subido_en = models.DateTimeField(auto_now_add=True)
+    es_principal = models.BooleanField(default=False)
 
     class Meta:
         verbose_name = 'Imagen de Alojamiento'
